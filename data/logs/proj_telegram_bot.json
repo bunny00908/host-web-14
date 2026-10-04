@@ -1,0 +1,442 @@
+[
+  {
+    "id": "h1kuv73s",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:57:17.265Z",
+    "level": "info",
+    "source": "runtime",
+    "message": "> [Input sent to process stdin: ********]"
+  },
+  {
+    "id": "5udbmyv7",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:57:34.950Z",
+    "level": "info",
+    "source": "system",
+    "message": "Application stopped."
+  },
+  {
+    "id": "acdcs161",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:57:34.950Z",
+    "level": "info",
+    "source": "system",
+    "message": "=============================================="
+  },
+  {
+    "id": "lqm35wts",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:57:34.951Z",
+    "level": "info",
+    "source": "system",
+    "message": "Deploying Project: Telegram Assistant Bot (telegram)"
+  },
+  {
+    "id": "sq6c3x55",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:57:34.951Z",
+    "level": "info",
+    "source": "system",
+    "message": "=============================================="
+  },
+  {
+    "id": "c8wmab3d",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:57:34.951Z",
+    "level": "info",
+    "source": "detector",
+    "message": "[1/7] Analyzing project structure and dependencies..."
+  },
+  {
+    "id": "qivnszxt",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:57:34.953Z",
+    "level": "info",
+    "source": "daytona",
+    "message": "[2/7] Dedicated Daytona sandbox [sbx_proj_telegram_bot] (isolated) allocated: 1 CPU, 1024MB RAM, 3GB Disk"
+  },
+  {
+    "id": "f816kxbq",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:57:34.954Z",
+    "level": "info",
+    "source": "dependency",
+    "message": "[3/7] Installing project dependencies..."
+  },
+  {
+    "id": "ipz68l63",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:57:34.954Z",
+    "level": "info",
+    "source": "dependency",
+    "message": "$ python3 -m pip install --break-system-packages -r requirements.txt"
+  },
+  {
+    "id": "yi9cv9km",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:57:35.056Z",
+    "level": "info",
+    "source": "dependency",
+    "message": "/usr/bin/python3: No module named pip"
+  },
+  {
+    "id": "7fu7rfji",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:57:35.062Z",
+    "level": "error",
+    "source": "system",
+    "message": "Deployment failed: Dependency installation failed with code 1: /usr/bin/python3: No module named pip\n"
+  },
+  {
+    "id": "xzpsy65h",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:23.351Z",
+    "level": "info",
+    "source": "system",
+    "message": "Application stopped."
+  },
+  {
+    "id": "nm8lb22z",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:23.351Z",
+    "level": "info",
+    "source": "system",
+    "message": "=============================================="
+  },
+  {
+    "id": "ubl0asyl",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:23.351Z",
+    "level": "info",
+    "source": "system",
+    "message": "Deploying Project: Telegram Assistant Bot (telegram)"
+  },
+  {
+    "id": "7gou7f1u",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:23.352Z",
+    "level": "info",
+    "source": "system",
+    "message": "=============================================="
+  },
+  {
+    "id": "e7pfojsp",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:23.352Z",
+    "level": "info",
+    "source": "detector",
+    "message": "[1/7] Analyzing project structure and dependencies..."
+  },
+  {
+    "id": "ievtir7s",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:23.354Z",
+    "level": "info",
+    "source": "daytona",
+    "message": "[2/7] Dedicated Daytona sandbox [sbx_proj_telegram_bot] (isolated) allocated: 1 CPU, 1024MB RAM, 3GB Disk"
+  },
+  {
+    "id": "irzysxvi",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:23.354Z",
+    "level": "info",
+    "source": "dependency",
+    "message": "[3/7] Installing project dependencies..."
+  },
+  {
+    "id": "f1ur4mkn",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:23.355Z",
+    "level": "info",
+    "source": "dependency",
+    "message": "$ python3 -m pip install --break-system-packages -r requirements.txt"
+  },
+  {
+    "id": "b4j8echk",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:23.389Z",
+    "level": "info",
+    "source": "dependency",
+    "message": "/usr/bin/python3: No module named pip"
+  },
+  {
+    "id": "a1qw1x9b",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:23.394Z",
+    "level": "warn",
+    "source": "dependency",
+    "message": "Notice: Python pip is not installed on this host environment. Skipping local pip install (Docker / Daytona container includes full python3-pip)."
+  },
+  {
+    "id": "v8k66380",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:23.395Z",
+    "level": "info",
+    "source": "runtime",
+    "message": "[4/7] Verifying runtime environment..."
+  },
+  {
+    "id": "e9l046xl",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:23.420Z",
+    "level": "info",
+    "source": "runtime",
+    "message": "[5/7] Starting application process with interactive PTY..."
+  },
+  {
+    "id": "nc6jqp7z",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:23.421Z",
+    "level": "info",
+    "source": "runtime",
+    "message": "$ python3 main.py"
+  },
+  {
+    "id": "z0a3tyl5",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:23.432Z",
+    "level": "info",
+    "source": "system",
+    "message": "[6/7] Running health verification..."
+  },
+  {
+    "id": "6n9hfdyz",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:23.446Z",
+    "level": "error",
+    "source": "runtime",
+    "message": "python3: can't open file '/app/applet/data/sandboxes/sbx_proj_telegram_bot/workspace/main.py': [Errno 2] No such file or directory"
+  },
+  {
+    "id": "ii5czswt",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:23.449Z",
+    "level": "error",
+    "source": "runtime",
+    "message": "Process exited with code 2"
+  },
+  {
+    "id": "ph94zv77",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:24.635Z",
+    "level": "success",
+    "source": "system",
+    "message": "[7/7] Deployment complete! Project \"Telegram Assistant Bot\" is now running."
+  },
+  {
+    "id": "6c5rtur4",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:25.452Z",
+    "level": "info",
+    "source": "runtime",
+    "message": "$ python3 main.py"
+  },
+  {
+    "id": "mr6ez56f",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:25.481Z",
+    "level": "error",
+    "source": "runtime",
+    "message": "python3: can't open file '/app/applet/data/sandboxes/sbx_proj_telegram_bot/workspace/main.py': [Errno 2] No such file or directory"
+  },
+  {
+    "id": "584jx7n6",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:25.482Z",
+    "level": "error",
+    "source": "runtime",
+    "message": "Process exited with code 2"
+  },
+  {
+    "id": "gdz1kh47",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:29.485Z",
+    "level": "info",
+    "source": "runtime",
+    "message": "$ python3 main.py"
+  },
+  {
+    "id": "ofsotkh0",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:29.510Z",
+    "level": "error",
+    "source": "runtime",
+    "message": "python3: can't open file '/app/applet/data/sandboxes/sbx_proj_telegram_bot/workspace/main.py': [Errno 2] No such file or directory"
+  },
+  {
+    "id": "4pzwa83y",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:29.514Z",
+    "level": "error",
+    "source": "runtime",
+    "message": "Process exited with code 2"
+  },
+  {
+    "id": "94o2s8nk",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:37.515Z",
+    "level": "info",
+    "source": "runtime",
+    "message": "$ python3 main.py"
+  },
+  {
+    "id": "jhq2wxoj",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:37.542Z",
+    "level": "error",
+    "source": "runtime",
+    "message": "python3: can't open file '/app/applet/data/sandboxes/sbx_proj_telegram_bot/workspace/main.py': [Errno 2] No such file or directory"
+  },
+  {
+    "id": "0dyfcusz",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:37.545Z",
+    "level": "error",
+    "source": "runtime",
+    "message": "Process exited with code 2"
+  },
+  {
+    "id": "lkaa4r33",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:58:37.545Z",
+    "level": "error",
+    "source": "system",
+    "message": "Application halted: exceeded maximum restart attempts (3)."
+  },
+  {
+    "id": "9hbjvx79",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:59:01.772Z",
+    "level": "info",
+    "source": "system",
+    "message": "Application stopped."
+  },
+  {
+    "id": "9ggiw2f4",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:59:01.773Z",
+    "level": "info",
+    "source": "system",
+    "message": "=============================================="
+  },
+  {
+    "id": "o3za3207",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:59:01.773Z",
+    "level": "info",
+    "source": "system",
+    "message": "Deploying Project: Telegram Assistant Bot (telegram)"
+  },
+  {
+    "id": "l5c763fu",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:59:01.773Z",
+    "level": "info",
+    "source": "system",
+    "message": "=============================================="
+  },
+  {
+    "id": "3mzrazw5",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:59:01.774Z",
+    "level": "info",
+    "source": "detector",
+    "message": "[1/7] Analyzing project structure and dependencies..."
+  },
+  {
+    "id": "s2eoebra",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:59:01.777Z",
+    "level": "info",
+    "source": "daytona",
+    "message": "[2/7] Dedicated Daytona sandbox [sbx_proj_telegram_bot] (isolated) allocated: 1 CPU, 1024MB RAM, 3GB Disk"
+  },
+  {
+    "id": "5nym4mtt",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:59:01.777Z",
+    "level": "info",
+    "source": "dependency",
+    "message": "[3/7] Installing project dependencies..."
+  },
+  {
+    "id": "09irpc4a",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:59:01.779Z",
+    "level": "info",
+    "source": "dependency",
+    "message": "$ python3 -m pip install --break-system-packages -r requirements.txt"
+  },
+  {
+    "id": "zjotbp3p",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:59:01.831Z",
+    "level": "info",
+    "source": "dependency",
+    "message": "/usr/bin/python3: No module named pip"
+  },
+  {
+    "id": "zrwb5pwx",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:59:01.836Z",
+    "level": "warn",
+    "source": "dependency",
+    "message": "Notice: Python pip is not installed on this host environment. Skipping local pip install (Docker / Daytona container includes full python3-pip)."
+  },
+  {
+    "id": "na52nxvl",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:59:01.837Z",
+    "level": "info",
+    "source": "runtime",
+    "message": "[4/7] Verifying runtime environment..."
+  },
+  {
+    "id": "f7nokjho",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:59:01.867Z",
+    "level": "info",
+    "source": "runtime",
+    "message": "[5/7] Starting application process with interactive PTY..."
+  },
+  {
+    "id": "g1zmt6lm",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:59:01.868Z",
+    "level": "info",
+    "source": "runtime",
+    "message": "$ python3 main.py"
+  },
+  {
+    "id": "hqg1wqun",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:59:01.875Z",
+    "level": "info",
+    "source": "system",
+    "message": "[6/7] Running health verification..."
+  },
+  {
+    "id": "gmvw3r10",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:59:01.894Z",
+    "level": "info",
+    "source": "runtime",
+    "message": "========================================\nHost Web 12 - Telegram Bot Running\nMTProto Protocol: Active (PyroFork layer)\nPython Version: 3.10.12\n========================================\nBot session initialized for token=712•••••••••"
+  },
+  {
+    "id": "iv9c050f",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:59:03.078Z",
+    "level": "success",
+    "source": "system",
+    "message": "[7/7] Deployment complete! Project \"Telegram Assistant Bot\" is now running."
+  },
+  {
+    "id": "bbwpostn",
+    "projectId": "proj_telegram_bot",
+    "timestamp": "2026-10-04T17:59:08.167Z",
+    "level": "info",
+    "source": "runtime",
+    "message": "> [Input sent to process stdin: ********]"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "name": "Host Web 11",
+  "description": "Cloud hosting and Daytona sandbox management platform for Telegram bots, Python APIs, Node.js applications, and static websites with automatic compatibility repair.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

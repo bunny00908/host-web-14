@@ -1,0 +1,18 @@
+[
+  {
+    "id": "pbuwa8he",
+    "projectId": "proj_0uuhjp0f",
+    "timestamp": "2026-10-03T06:41:39.694Z",
+    "level": "error",
+    "source": "runtime",
+    "message": "INFO:     Shutting down"
+  },
+  {
+    "id": "ncdpm9a2",
+    "projectId": "proj_0uuhjp0f",
+    "timestamp": "2026-10-03T06:41:39.796Z",
+    "level": "error",
+    "source": "runtime",
+    "message": "INFO:     Waiting for application shutdown.\nINFO:     Application shutdown complete.\nINFO:     Finished server process [3165]"
+  }
+]

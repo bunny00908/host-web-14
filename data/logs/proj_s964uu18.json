@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1hyyknti",
+    "projectId": "proj_s964uu18",
+    "timestamp": "2026-10-03T06:40:22.570Z",
+    "level": "error",
+    "source": "runtime",
+    "message": "INFO:     Shutting down"
+  },
+  {
+    "id": "so3dfwmh",
+    "projectId": "proj_s964uu18",
+    "timestamp": "2026-10-03T06:40:22.673Z",
+    "level": "error",
+    "source": "runtime",
+    "message": "INFO:     Waiting for application shutdown.\nINFO:     Application shutdown complete.\nINFO:     Finished server process [2975]"
+  }
+]

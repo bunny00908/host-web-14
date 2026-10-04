@@ -1,0 +1,17 @@
+{
+  "serverUrl": "https://app.daytona.io/api",
+  "apiKey": "dtn_42ac7e9ed1b9ead5e45092fedbfd300914dd1302a01b1ed0fcd971a17d66b9ee",
+  "target": "us",
+  "defaultCpu": 1,
+  "defaultRam": 1024,
+  "defaultDisk": 3,
+  "maxCpu": 4,
+  "maxRam": 8192,
+  "maxDisk": 20,
+  "availableCpu": 4,
+  "availableRam": 8192,
+  "availableDisk": 20,
+  "isConnected": true,
+  "mode": "isolated-sandbox",
+  "lastChecked": "2026-10-03T07:05:02.902Z"
+}
